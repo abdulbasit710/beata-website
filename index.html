@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171615">
+  <meta name="description" content="Meet Beata and Jagoda Nieckarz, explore their poetry and original illustrations, and discover The Art of Being.">
+  <title>Nieckarz Studio — The Art of Being</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero-velvet-backdrop.webp">
+  <link rel="preload" as="image" href="assets/book-hardcover.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="assets/flipbook.bundle.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Nieckarz Studio home"><img class="brand-logo" src="assets/gothic-doorway-logo.png" alt="Nieckarz Studio" width="1278" height="1230"></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about">About</a><a href="#bookshelf">Bookshelf</a><a href="#preview">Preview</a><a href="#gallery">Gallery</a><a href="#testimonials">Testimonials</a><a href="#faqs">FAQs</a>
+        <a class="nav-cta" href="#book">Explore the book <span aria-hidden="true">↗</span></a>
+        <span class="social-list header-social" aria-label="Social profile links coming soon"><span class="social-icon" role="img" aria-label="Facebook link coming soon" title="Facebook link coming soon">f</span><span class="social-icon social-instagram" role="img" aria-label="Instagram link coming soon" title="Instagram link coming soon"><i></i></span><span class="social-icon" role="img" aria-label="Threads link coming soon" title="Threads link coming soon">@</span><span class="social-icon" role="img" aria-label="X (Twitter) link coming soon" title="X (Twitter) link coming soon">𝕏</span></span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow gold">The world of Beata &amp; Jagoda Nieckarz</p>
+          <h1 id="hero-heading">The art of <em>feeling</em> everything.</h1>
+          <p class="hero-subtitle">Two generations. Two creative voices.</p>
+          <div class="hero-actions"><a class="button button-gold" href="#bookshelf">Discover the book <span aria-hidden="true">↗</span></a><a class="text-link light" href="#about">Explore the studio <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <img class="hero-book" src="assets/book-hardcover.png" alt="The Art of Being hardcover book" width="500" height="650" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="about paper-section" id="about" aria-labelledby="about-heading">
+      <div class="wrap about-grid">
+        <div class="about-intro"><p class="eyebrow ruled">About the studio</p><h2 id="about-heading">Two voices,<br><em>one world.</em></h2><p>A mother and daughter brought together by poetry and art.</p><a class="text-link" href="#artists">Meet the artists <span aria-hidden="true">↗</span></a></div>
+        <div class="artists" id="artists">
+          <article class="artist"><img src="assets/beata-burgundy.png" alt="Beata Nieckarz holding a pen against a burgundy background" width="320" height="390" loading="lazy"><div><h3>Beata<br>Nieckarz</h3><span class="small-rule"></span><p>Poet &amp; Writer</p></div></article>
+          <article class="artist"><img src="assets/jagoda.png" alt="Portrait of Jagoda Nieckarz" width="320" height="390" loading="lazy"><div><h3>Jagoda<br>Nieckarz</h3><span class="small-rule"></span><p>Artist &amp;<br>Illustrator</p></div></article>
+        </div>
+      </div>
+      <div class="wrap about-bios" aria-label="About the artists">
+        <article>
+          <p class="eyebrow">The writer</p>
+          <h3>Beata’s story</h3>
+          <p>Born in Zamość, Poland, Beata published her first poetry collection, <cite>Shadows of Words</cite>, in 1995. A former teacher and educator, she moved to Ireland in 2006 and continued writing through the years that followed. Her poetry draws on lived experience, nature, love and loss, and a lasting curiosity about what makes us human.</p>
+        </article>
+        <article>
+          <p class="eyebrow">The artist</p>
+          <h3>Jagoda’s vision</h3>
+          <p>Born in Zamość and raised in Ireland from age six, Jagoda brings her interests in philosophy, languages, music, film and art to her work. <cite>The Art of Being</cite> is her debut as both an illustrator and prose author. Her drawings respond to Beata’s poems, adding another emotional perspective to the words.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="book-section" id="book" aria-labelledby="book-heading">
+      <div class="wrap book-grid">
+        <div class="book-intro"><p class="eyebrow gold">The Art of Being</p><h2 id="book-heading">About the book</h2><p>Poetry, prose and hand-drawn illustrations explore identity, love, heartbreak and renewal.</p></div>
+        <div class="book-explorer"><div class="tabs" role="tablist" aria-label="Themes in The Art of Being"><button type="button" role="tab" id="tab-identity" aria-controls="panel-identity" aria-selected="true" tabindex="0">Identity</button><button type="button" role="tab" id="tab-love" aria-controls="panel-love" aria-selected="false" tabindex="-1">Love</button><button type="button" role="tab" id="tab-loss" aria-controls="panel-loss" aria-selected="false" tabindex="-1">Loss</button><button type="button" role="tab" id="tab-renewal" aria-controls="panel-renewal" aria-selected="false" tabindex="-1">Renewal</button></div>
+          <div class="theme-panel" id="panel-identity" role="tabpanel" aria-labelledby="tab-identity"><h3>The Self Takes Shape</h3><figure class="artwork-frame artwork-frame-wide"><img src="assets/identity-banner-mockup.png" alt="A complete illustration of a fish above a burgundy horizon" width="501" height="96" loading="lazy"></figure></div>
+          <div class="theme-panel" id="panel-love" role="tabpanel" aria-labelledby="tab-love" hidden><h3>The Soul in Love</h3><figure class="artwork-frame artwork-frame-portrait"><img src="assets/art-six-feet-deep.jpg" alt="Complete floral portrait of a woman from the original manuscript" width="525" height="603" loading="lazy"></figure></div>
+          <div class="theme-panel" id="panel-loss" role="tabpanel" aria-labelledby="tab-loss" hidden><h3>How Love Breaks</h3><figure class="artwork-frame artwork-frame-portrait"><img src="assets/art-void.jpg" alt="Complete dark illustration of a seated figure from the original manuscript" width="525" height="603" loading="lazy"></figure></div>
+          <div class="theme-panel" id="panel-renewal" role="tabpanel" aria-labelledby="tab-renewal" hidden><h3>The Art of Becoming Whole</h3><figure class="artwork-frame artwork-frame-landscape"><img src="assets/renewal-woodland-whale.jpg" alt="Complete illustration of a whale among woodland trees" width="949" height="569" loading="lazy"></figure></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bookshelf paper-section" id="bookshelf" aria-labelledby="bookshelf-heading"><div class="wrap shelf-grid">
+      <div class="shelf-intro"><p class="eyebrow ruled">The bookshelf</p><h2 id="bookshelf-heading">Find your<br><em>edition</em></h2><a class="text-link" href="#preview">Preview the pages <span aria-hidden="true">↗</span></a></div>
+      <div class="edition-cards" aria-label="Book editions">
+        <a class="edition-card selected" data-edition="0" href="https://www.abebooks.com/products/isbn/9781995804378" target="_blank" rel="noopener noreferrer"><img src="assets/book-paperback.jpg" alt="The Art of Being paperback cover" width="240" height="340" loading="lazy"><span>Paperback <b aria-hidden="true">↗</b></span></a>
+        <a class="edition-card" data-edition="1" href="https://www.abebooks.com/products/isbn/9781995804385" target="_blank" rel="noopener noreferrer"><img src="assets/book-hardcover.png" alt="The Art of Being hardcover" width="240" height="340" loading="lazy"><span>Hardcover <b aria-hidden="true">↗</b></span></a>
+      </div>
+      <div class="edition-controls"><a class="button button-outline" id="view-edition" href="https://www.abebooks.com/products/isbn/9781995804378" target="_blank" rel="noopener noreferrer">View paperback <span aria-hidden="true">↗</span></a><div class="arrow-pair"><button type="button" id="edition-prev" aria-label="Select previous edition">‹</button><button type="button" id="edition-next" aria-label="Select next edition">›</button></div><p class="sr-only" id="edition-status" aria-live="polite">Paperback selected</p></div>
+    </div></section>
+
+    <section class="preview-section" id="preview" aria-labelledby="preview-heading"><div class="wrap"><div class="preview-heading"><div><p class="eyebrow gold">Look inside</p><h2 id="preview-heading">Turn the pages</h2></div><p>Explore the supplied 26-page manuscript in an interactive book.</p></div><div id="flipbook-root"><p class="flipbook-loading">Preparing the book preview…</p></div><noscript><p><a href="assets/the-art-of-being-preview.pdf">Open the PDF preview</a> to read the pages.</p></noscript></div></section>
+
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading"><div class="wrap gallery-grid"><div class="gallery-intro"><p class="eyebrow gold">Illustrations</p><h2 id="gallery-heading">In ink and<br>imagination</h2><p>Original illustrations from the book.</p><a class="text-link light" href="#gallery-items">Open the gallery <span aria-hidden="true">↗</span></a></div><div class="gallery-items" id="gallery-items"><button class="gallery-tile" type="button" data-index="0" aria-label="Expand illustrated figure"><img src="assets/art-human.jpg" alt="Surreal illustrated figure seated on a chair" loading="lazy"><span aria-hidden="true">↗</span></button><button class="gallery-tile" type="button" data-index="1" aria-label="Expand illustrated ram"><img src="assets/art-ram.jpg" alt="Original ram illustration from The Art of Being" loading="lazy"><span aria-hidden="true">↗</span></button><button class="gallery-tile" type="button" data-index="2" aria-label="Expand existentialism illustration"><img src="assets/art-existentialism.jpg" alt="Original existentialism illustration from The Art of Being" loading="lazy"><span aria-hidden="true">↗</span></button></div></div></section>
+
+    <section class="reader-section paper-section" id="testimonials" aria-labelledby="reader-heading">
+      <div class="wrap reader-layout">
+        <div class="reader-intro"><p class="eyebrow ruled">Testimonials</p><h2 id="reader-heading">Readers’<br><em>reflections</em></h2><p>What stayed with you after the last page? This space is ready for genuine reader voices.</p><button class="button button-burgundy" type="button" id="reflection-open">Write a reflection <span aria-hidden="true">↗</span></button></div>
+        <div class="reader-content"><p class="sample-label"><strong>Sample reflections</strong> · Illustrative copy inspired by the book; these are not reader reviews.</p><div class="testimonial-samples">
+          <blockquote><span aria-hidden="true">“</span><p>The poems invite me to slow down and notice feelings I might otherwise pass by.</p></blockquote>
+          <blockquote><span aria-hidden="true">“</span><p>Each illustration gives the words another life, with details I want to return to.</p></blockquote>
+          <blockquote><span aria-hidden="true">“</span><p>The conversation between a mother and daughter brings two ways of seeing into one book.</p></blockquote>
+          <blockquote><span aria-hidden="true">“</span><p>Love and loss appear side by side, leaving room for change and renewal.</p></blockquote>
+          <blockquote><span aria-hidden="true">“</span><p>It is a book to revisit slowly, finding a different image or line each time.</p></blockquote>
+        </div><div class="reflection-form" id="reflection-form" hidden><label for="reflection-text">Your reflection</label><textarea id="reflection-text" rows="4" placeholder="Write what stayed with you…"></textarea><button class="button button-outline" id="copy-reflection" type="button">Copy reflection</button><p class="reflection-note">Your reflection stays in your browser. Copy it to share it wherever you choose.</p><p id="copy-status" role="status"></p></div></div>
+      </div>
+    </section>
+    <section class="faq-section paper-section" id="faqs" aria-labelledby="faq-heading"><div class="wrap faq-layout"><div class="faq-intro"><p class="eyebrow ruled">Good to know</p><h2 id="faq-heading">Frequently asked<br><em>questions</em></h2><p>More about the book, the artists, and the editions.</p></div><div class="faq">
+      <details open><summary>What is The Art of Being about?</summary><p>It brings together poetry, prose and hand-drawn illustrations to explore identity, love, loss and renewal.</p></details>
+      <details><summary>Who created the book?</summary><p>Beata Nieckarz wrote the poetry, while Jagoda Nieckarz created the illustrations and contributed reflective prose. Their work makes the book a collaboration between mother and daughter.</p></details>
+      <details><summary>Are the illustrations original?</summary><p>Yes. Jagoda created the illustrations as a visual response to the poetry. You can see selected pieces in the <a href="#gallery">illustration gallery</a>.</p></details>
+      <details><summary>What kinds of writing are inside?</summary><p>The book combines poems with short reflective prose and visual art. The words and images offer different ways to engage with its themes.</p></details>
+      <details><summary>Which editions can I explore?</summary><p>The <a href="#bookshelf">Bookshelf</a> links to paperback and hardcover listings. The retailer pages have the latest details about each edition.</p></details>
+      <details><summary>Where can I get a copy?</summary><p>Choose an edition in the <a href="#bookshelf">Bookshelf</a> to open its AbeBooks listing.</p></details>
+      <details><summary>Can I share my own reflection?</summary><p>Use the “Write a reflection” button above to write and copy your thoughts. The website does not currently send or publish reflections.</p></details>
+    </div></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="#top" aria-label="Nieckarz Studio, back to top"><img class="brand-logo" src="assets/gothic-doorway-logo.png" alt="Nieckarz Studio" width="1278" height="1230" loading="lazy"></a><nav aria-label="Footer navigation"><a href="#about">About</a><a href="#bookshelf">Bookshelf</a><a href="#preview">Preview</a><a href="#gallery">Gallery</a><a href="#faqs">FAQs</a></nav><div class="footer-social"><span class="social-list" aria-label="Social profile links coming soon"><span class="social-icon" role="img" aria-label="Facebook link coming soon" title="Facebook link coming soon">f</span><span class="social-icon social-instagram" role="img" aria-label="Instagram link coming soon" title="Instagram link coming soon"><i></i></span><span class="social-icon" role="img" aria-label="Threads link coming soon" title="Threads link coming soon">@</span><span class="social-icon" role="img" aria-label="X (Twitter) link coming soon" title="X (Twitter) link coming soon">𝕏</span></span><small>Profile links coming soon</small></div></div></footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Illustration viewer"><button class="lightbox-close" type="button" aria-label="Close illustration viewer">×</button><button class="lightbox-prev" type="button" aria-label="Previous illustration">‹</button><figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="lightbox-next" type="button" aria-label="Next illustration">›</button></dialog>
+</body>
+</html>
