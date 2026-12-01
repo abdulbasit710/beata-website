@@ -128,3 +128,57 @@
 .flipbook-ui.is-front-cover .book-pages:has(.stf__wrapper.--landscape){transform:translateX(-25%)}
 .flipbook-ui.is-back-cover .book-pages:has(.stf__wrapper.--landscape){transform:translateX(25%)}
 @media(prefers-reduced-motion:reduce){.flipbook-ui .book-pages{transition:none}}
+
+/* Compact header and a calmer type scale across the studio. */
+.site-header .header-inner{min-height:104px}
+.site-header .brand .brand-logo{width:104px}
+.site-header .primary-nav{gap:clamp(.8rem,1.35vw,1.35rem);font-size:.84rem}
+.site-header .primary-nav>.nav-cta{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;min-height:40px;margin-left:.35rem;padding:.55rem .9rem;border:1px solid var(--gold);border-radius:2px;line-height:1.2;white-space:nowrap}
+.site-header .primary-nav>.nav-cta span{line-height:1}
+h2{font-size:clamp(2.55rem,4.5vw,4.15rem)}
+h3{font-size:1.9rem}
+.hero h1{font-size:clamp(3.75rem,5.7vw,6.45rem)}
+.gallery-intro h2{font-size:clamp(2.4rem,3.5vw,3.6rem)}
+.faq h2{font-size:clamp(2.3rem,3.8vw,3.6rem)}
+.faq-intro h2{font-size:clamp(2.6rem,4.2vw,4.15rem)}
+.about-bios h3{font-size:2rem}
+@media(max-width:1120px){
+  .site-header .header-inner{min-height:88px}
+  .site-header .brand .brand-logo{width:88px}
+  .site-header .primary-nav{gap:0}
+  .site-header .primary-nav>.nav-cta{display:flex;justify-content:space-between;min-height:46px;margin:.8rem 0 0;padding:.85rem 1.1rem}
+}
+@media(max-width:720px){
+  .site-header .header-inner{min-height:76px}
+  .site-header .brand .brand-logo{width:76px}
+  .hero h1{font-size:clamp(3.4rem,10.5vw,5.2rem)}
+  .about-intro h2{font-size:3.4rem}
+  .book-intro h2{font-size:3.3rem}
+}
+@media(max-width:430px){.hero h1{font-size:clamp(3.15rem,11vw,3.45rem)}}
+
+/* Editorial detail and clearer depth for the main sections. */
+.about,.bookshelf,.reader-section{padding-block:clamp(3.5rem,5vw,5rem)}
+.book-section,.gallery-section{padding-block:clamp(3.5rem,4.5vw,4.5rem)}
+.about-intro h2,.shelf-intro h2,.reader-intro h2{letter-spacing:-.025em}
+.artist img{border:1px solid #a87551;box-shadow:12px 14px 0 #6e312019,0 14px 30px #361b1721}
+.artist+.artist{border-left-color:#b98d63}
+.book-intro{border-right-color:#d2a86c}
+.tabs button{min-height:44px}
+.theme-panel .artwork-frame{box-shadow:0 15px 35px #19030745}
+.edition-card{background:linear-gradient(145deg,#fffaf0b8,#eed6ba55);box-shadow:0 8px 22px #4c291417}
+.edition-card.selected{background:linear-gradient(145deg,#fffaf0,#f0d7b9a3);box-shadow:0 12px 28px #4c291427}
+.edition-card img{transition:transform .35s ease}
+.edition-card:hover img{transform:translateY(-4px)}
+.gallery-tile{box-shadow:0 12px 24px #0004}
+.gallery-tile img{transition:transform .5s cubic-bezier(.22,1,.36,1),filter .5s ease}
+.gallery-tile:hover img{transform:scale(1.035);filter:brightness(.86)}
+.gallery-tile span{width:32px;height:32px;top:.65rem;right:.65rem}
+.button-gold{background:linear-gradient(135deg,#f4ca78,#dfaa50)}
+.button-gold:hover{background:linear-gradient(135deg,#ffda90,#edb761)}
+@media(max-width:720px){
+  .about,.bookshelf,.reader-section,.book-section,.gallery-section{padding-block:3.2rem}
+  .artist img{box-shadow:6px 8px 0 #6e312019}
+  .edition-card{box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){.edition-card img{transition:none}}

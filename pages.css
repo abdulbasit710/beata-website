@@ -3,7 +3,7 @@
 .page-hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4rem;min-height:620px;padding-block:4rem}
 .page-hero h1{font-size:clamp(4.5rem,8vw,8.5rem);line-height:.91;letter-spacing:-.035em;margin:0 0 1.5rem}.page-hero h1 em{color:#eab866;font-weight:400}
 .page-lede{font-size:clamp(1.08rem,1.6vw,1.35rem);max-width:34ch;color:#f1ded4;line-height:1.5;margin-bottom:2rem}
-.hero-portrait{position:relative;width:min(100%,455px);justify-self:center;padding:18px;border:1px solid #bd915d;background:#250a0f;box-shadow:22px 24px 50px #0008;transform:rotate(2deg)}.hero-portrait img{width:100%;height:490px;object-fit:cover}.hero-portrait span,.dialogue-image span{display:block;color:#eacb9f;font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;padding-top:1rem}
+.hero-portrait{position:relative;width:min(100%,455px);justify-self:center;padding:18px;border:1px solid #bd915d;background:#250a0f;box-shadow:22px 24px 50px #0008}.hero-portrait img{width:100%;height:490px;object-fit:cover}.hero-portrait span,.dialogue-image span{display:block;color:#eacb9f;font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;padding-top:1rem}
 .story-section,.edition-section,.contact-section{padding:6rem 0}.story-grid{display:grid;grid-template-columns:minmax(250px,35%) 1fr;gap:clamp(2rem,7vw,7rem)}.story-side h2,.section-heading h2,.contact-aside h2{font-size:clamp(3.3rem,5vw,5.5rem)}.story-side>p:last-child{max-width:32ch}.chapter-explorer{border-top:1px solid #a97c55}.chapter-buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;padding:1rem 0}.chapter-buttons button,.theme-switch button{background:transparent;border:0;border-bottom:2px solid transparent;text-align:left;padding:.8rem .5rem;color:#6b4539;cursor:pointer}.chapter-buttons button span{display:block;font:1.5rem/1 var(--serif);margin-top:.35rem;color:#281711}.chapter-buttons button[aria-selected="true"]{border-color:#6a1420;color:#6a1420}.chapter-panels{background:#fff8edab;border:1px solid #c6a37d;min-height:250px;padding:2rem 2.3rem}.chapter-number,.edition-kicker{font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#773c2a}.chapter-panels h3{font-size:3rem;margin:1rem 0}.chapter-panels p{font-size:1rem;max-width:57ch;line-height:1.75;margin:0}
 .creative-dialogue,.inside-section,.contact-next{background:#320910 url('assets/burgundy-velvet.webp') center/cover;color:#fff;padding:6rem 0;border-block:1px solid var(--gold)}.dialogue-grid{display:grid;grid-template-columns:42% 1fr;gap:clamp(2rem,8vw,8rem);align-items:center}.dialogue-image{max-width:450px;padding:14px;background:#17090d;border:1px solid #bd915d;box-shadow:20px 20px 40px #0005}.dialogue-image img{width:100%;height:450px;object-fit:cover}.dialogue-grid h2,.inside-grid h2,.contact-next h2{font-size:clamp(3.5rem,6vw,6rem)}.dialogue-grid h2 em,.inside-grid h2 em{color:#e7b663}.dialogue-grid p:not(.eyebrow){color:#eadbd5;max-width:54ch}.dialogue-grid .text-link{margin-top:1rem}.page-closer{padding:5.5rem 0;text-align:center}.page-closer .eyebrow{justify-content:center}.page-closer h2{font-size:clamp(3.2rem,5vw,5.4rem);margin-bottom:2rem}.footer-signoff{font:italic 1.4rem var(--serif);color:#d4b893;margin:0}
 .shelf-hero-book{justify-self:center;filter:drop-shadow(25px 30px 18px #090305aa)}.shelf-hero-book img{height:min(60vh,550px);width:auto}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2rem}.section-heading h2{margin:0}.section-heading>p{max-width:31ch;margin:0}.large-editions{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}.large-edition{position:relative;display:grid;grid-template-columns:45% 1fr;align-items:center;gap:1.5rem;min-height:420px;padding:2rem;border:1px solid #b78f68;background:#fff8eda8;transition:transform .3s,box-shadow .3s}.large-edition:hover{transform:translateY(-5px);box-shadow:0 16px 35px #5a2a262b}.edition-kicker{position:absolute;top:1.3rem;left:1.5rem}.large-edition img{height:330px;width:100%;object-fit:contain;filter:drop-shadow(9px 14px 8px #26101266)}.large-edition h3{font-size:3rem;margin-bottom:.5rem}.large-edition p{max-width:24ch}.large-edition .button{margin-top:1rem}.inside-grid{display:grid;grid-template-columns:40% 1fr;align-items:center;gap:5vw}.inside-grid h2{margin-bottom:1rem}.inside-grid p:not(.eyebrow){max-width:34ch;color:#eadbd5}.theme-switch{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}.theme-switch button{color:#f1d3c4;padding:.5rem .7rem}.theme-switch button[aria-selected="true"]{color:#ffd58a;border-color:#ffd58a}.theme-display{border:1px solid #b78b61;background:#180a0d;padding:1.2rem;min-height:420px;display:grid;place-items:center}.theme-display article{width:100%;text-align:center}.theme-display img{max-height:340px;width:100%;object-fit:contain}.theme-display h3{font-size:2rem;margin:1rem 0 0;color:#f0d7bc}
@@ -81,3 +81,28 @@
 @media(min-width:1051px) and (max-width:1250px){.reflection-prompts button{min-height:190px}}
 @media(prefers-reduced-motion:reduce){.reflection-prompts button{transition:none}}
 .contact-draft[hidden]{display:none}.contact-draft{margin-top:1.2rem;padding-top:1rem;border-top:1px solid #c49b74}.contact-draft textarea{background:#fff7e8}
+
+/* Keep the inner pages in step with the smaller homepage headings. */
+.page-hero h1{font-size:clamp(4rem,7.2vw,7.5rem)}
+.story-side h2,.section-heading h2,.contact-aside h2{font-size:clamp(3rem,4.5vw,4.9rem)}
+.dialogue-grid h2,.inside-grid h2,.contact-next h2{font-size:clamp(3.15rem,5.4vw,5.35rem)}
+.page-closer h2{font-size:clamp(2.9rem,4.5vw,4.8rem)}
+.chapter-panels h3,.large-edition h3{font-size:2.7rem}
+.theme-display h3{font-size:1.8rem}
+.subpage-intro h1{font-size:clamp(3.9rem,7.2vw,7.1rem)}
+.reflection-layout h2,.faq-page-grid h2{font-size:clamp(3rem,4.5vw,4.5rem)}
+.reflection-write h2{font-size:clamp(2.7rem,3.6vw,3.6rem)}
+.editorial-footer .footer-feature-copy h2{font-size:clamp(3.35rem,6.3vw,6.55rem)}
+@media(max-width:650px){.page-hero h1{font-size:clamp(3.55rem,13vw,5.3rem)}}
+@media(max-width:600px){
+  .subpage-intro h1{font-size:clamp(3.4rem,12.5vw,4.9rem)}
+  .editorial-footer .footer-feature-copy h2{font-size:clamp(3.35rem,11.5vw,5.15rem)}
+}
+
+/* Give the book and artwork a little more presence on inner pages. */
+.large-edition{background:linear-gradient(145deg,#fffaf0cf,#efd9c0a3);box-shadow:0 12px 30px #44230f17}
+.large-edition:hover{box-shadow:0 18px 35px #44230f2b}
+.theme-display{background:radial-gradient(ellipse at center,#3b1a1d 0,#180a0d 75%);box-shadow:0 16px 35px #10050838}
+.art-card{box-shadow:0 10px 24px #33141220}
+.art-card span{border-top:1px solid #b98756;background:#271016}
+@media(max-width:650px){.large-edition{box-shadow:0 8px 20px #44230f17}}
