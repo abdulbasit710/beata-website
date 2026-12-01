@@ -29,6 +29,7 @@ if (watch) {
     copyFile(new URL('./index.html', import.meta.url), new URL('./dist/index.html', import.meta.url)),
     copyFile(new URL('./styles.css', import.meta.url), new URL('./dist/styles.css', import.meta.url)),
     copyFile(new URL('./app.js', import.meta.url), new URL('./dist/app.js', import.meta.url)),
+    ...['about.html', 'bookshelf.html', 'contact.html', 'pages.css', 'pages.js'].map(name => copyFile(new URL(`./${name}`, import.meta.url), new URL(`./dist/${name}`, import.meta.url))),
     cp(new URL('./assets/', import.meta.url), new URL('./dist/assets/', import.meta.url), { recursive: true, force: true })
   ]);
 }

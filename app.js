@@ -34,6 +34,7 @@ lightbox.addEventListener('close',()=>originTile?.focus());
 
 const reflectionForm=document.getElementById('reflection-form');
 document.getElementById('reflection-open').addEventListener('click',()=>{reflectionForm.hidden=false;document.getElementById('reflection-text').focus()});
+document.querySelectorAll('[data-reflection-prompt]').forEach(button=>button.addEventListener('click',()=>{reflectionForm.hidden=false;document.querySelectorAll('[data-reflection-prompt]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));const field=document.getElementById('reflection-text');field.placeholder=button.dataset.reflectionPrompt;field.focus()}));
 document.getElementById('copy-reflection').addEventListener('click',async()=>{const value=document.getElementById('reflection-text').value;const status=document.getElementById('copy-status');if(!value.trim()){status.textContent='Write a reflection first.';return}try{await navigator.clipboard.writeText(value);status.textContent='Reflection copied to clipboard.'}catch{status.textContent='Copy is unavailable in this browser. Select the text to copy it.'}});
 
 // Animate sections once when they enter the viewport; content stays visible without JavaScript.
